@@ -76,7 +76,7 @@ body {
 }
 
 
-@media (max-width: 768px) {
+@media (max-width: 800px) {
     .main {
         flex-direction: column;
         background-image: url(images/image1.jpg);
