@@ -1,0 +1,122 @@
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #f9df82;
+    z-index: 10;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navigation {
+    display: flex;
+    gap: 25px;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: #737373;
+}
+
+.services {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.service-card {
+    flex: 1;
+    background-color: #f6f6f6;
+    padding: 40px 20px;
+    box-shadow: 0 5px 10px #00000010;
+}
+
+.service-card {
+    transition: transform 0.5s, background-color 0.5s,
+                color 0.5s;
+}
+
+.service-card:hover {
+    transform: scale(1.05);
+    background-color: #00a0c1;
+    color: white;
+}
+
+.hero {
+    background-color: #f9df82;
+    width: 100%;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    min-height: 650px;
+}
+
+.hero-image {
+    flex: 1;
+    align-self: flex-end;
+}
+
+.hero-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.buttons a {
+    padding: 15px 30px;
+    border-radius: 40px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.primary-button {
+    background-color: #00a0c1;
+    color: white;
+    border: 1px solid #00a0c1;
+}
+
+.secondary-button {
+    background-color: transparent;
+    color: #00a0c1;
+    border: 1px solid #00a0c1;
+}
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .navigation {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .header {
+        background-color: #f6f6f6;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+}
