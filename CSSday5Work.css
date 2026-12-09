@@ -128,15 +128,30 @@ body {
 @media (max-width: 768px) {
     .navbar {
         flex-direction: column;
+        position: relative;
     }
+
     .navigation {
         flex-direction: column;
         align-items: center;
     }
+
     .header {
         background-color: #f6f6f6;
     }
+
     .cards {
         flex-direction: column;
+    }
+
+    .logo {
+        align-self: flex-start;
+    }
+
+    .icons {
+        position: absolute;
+        top: 30px;
+        right: 20px;
+
     }
 }
