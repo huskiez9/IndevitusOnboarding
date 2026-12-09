@@ -16,6 +16,7 @@
 .navigation {
     display: flex;
     gap: 25px;
+    align-items: center;
 }
 
 .navigation a {
@@ -99,6 +100,29 @@
     background-color: transparent;
     color: #00a0c1;
     border: 1px solid #00a0c1;
+}
+
+body {
+    margin: 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 160px;
+}
+
+.icons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.icons img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    cursor: pointer;
 }
 
 @media (max-width: 768px) {
