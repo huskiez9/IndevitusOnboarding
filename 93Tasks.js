@@ -193,3 +193,5 @@ let person = {
     age: "18", 
     occupation: "Programmer"
 };
+console.log(person);
+console.log(person.name);
