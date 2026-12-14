@@ -99,11 +99,97 @@ function greet(name) {
 greet("Hamza");
 
 function calculateSum(num1, num2) {
-    num3 = num1 + num2;
+    let num3 = num1 + num2;
     console.log(num3);
 }
 calculateSum(2, 3);
 
 let globalVar = "Hello World";
 console.log(globalVar);
-function localFunction(
+
+function localFunction() {
+    let localVar = "Hello World too";
+    console.log(localVar);
+
+}
+
+localFunction();
+// console.log(localVar);
+
+// Error observed: ReferenceError: localVar is not defined
+
+function closureFunction() {
+    return function(innerVar) {
+        console.log(`This message includes both ${innerVar} and ${globalVar} and has access to them.`);
+    }
+
+}
+let storedFunction = closureFunction();
+storedFunction("Hello there");
+
+/**
+ * Day 3 – Arrays and objects
+Working with arrays: Methods and iteration.
+Introduction to objects: Properties and methods.
+Introduction to JSON.
+Useful links:
+• Global objects in JS: https://developer.mozilla.org/en-
+US/docs/Web/JavaScript/Reference/Global_Objects/Array
+• Object manipulation: https://developer.mozilla.org/en-
+US/docs/Web/JavaScript/Guide/Working_with_Objects
+• Arrays: https://www.w3schools.com/js/js_arrays.asp
+• Objects: https://www.w3schools.com/js/js_objects.asp
+Task 1: Working with Arrays
+• Create an array called fruits containing the names of three fruits (e.g.,
+"apple", "orange", "banana").
+• Add a new fruit to the end of the fruit array.
+• Remove the last fruit from the fruits array.
+• Use a loop (either for or while) to log each fruit in the fruits array to the
+console.
+Task 2: Introduction to Objects
+• Create an object called a person with properties for name, age, and
+occupation.
+• Assign values to these properties based on a fictional person.
+• Log the entire person object to the console.
+• Access and log the name property of the person object.
+• Add a new property called hobbies to the person object, which should be
+an array of three hobbies.
+• Log the person object again after adding the hobbies property.
+Task 3: Introduction to JSON
+• Convert the person object into a JSON string using JSON.stringify().
+• Log the resulting string to the console.
+• Create a variable called jsonString and assign it a JSON-formatted string
+representing a book with properties like title, author, and year.
+• Use JSON.parse() to convert the JSONString back into a JavaScript
+object. Log the resulting object to the console.
+Task 4: Managing a Shopping List
+• Array Initialization: Create an array named shoppingList containing at
+least 5 items (strings) that you need to buy at the store.
+• Filtering the List: Use the filter method to create a new array called
+urgentItems that includes only the items from the shoppingList that are
+considered urgent (you can define the urgency criteria, e.g., items to buy
+today).
+• Mapping the List: Use the map method to create a new array called
+formattedList that contains strings in the format "Buy: [item]" for each item
+in the original shoppingList.
+• Finding an Item: Use the find method to find and log to the console the
+first item in the shoppingList that includes the word "bread".
+• Reducing the List: Use the reduce method to calculate the total number
+of characters in all the items of the shoppingList. Log the total to the
+console.
+• Splicing an Item: Use the splice method to remove the last item from the
+shoppingList. Log the modified shoppingList to the console.
+ */
+
+let fruits = ["apple", "orange", "banana"];
+fruits.push("tomato");
+fruits.pop();
+for (let fruit of fruits) {
+    console.log(fruit);
+}
+
+let person = {
+    name: "Huan",
+    age: "18", 
+    occupation: "Programmer"
+};
