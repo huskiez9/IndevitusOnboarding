@@ -30,16 +30,19 @@ let firstName = 'Hamza';
 let lastName = 'Pandzo';
 let age = 18;
 let isStudent = true;
-console.log(firstName, lastName, age, isStudent);
 let birthYear = 2008;
 let currentAge = new Date().getFullYear() - birthYear;
 let isAdult = currentAge >= 18;
+
+console.log(firstName, lastName, age, isStudent);
 console.log(currentAge, isAdult)
+
 if (isStudent) {
     console.log("You are a student.");
 } else if (!isStudent) {
     console.log("You are not a student.");
 }
+
 for (let i = 1; i < 6; i++) {
     console.log(i);
 }
@@ -109,8 +112,12 @@ console.log(globalVar);
 
 function localFunction() {
     let localVar = "Hello World too";
-    console.log(localVar);
 
+    if (true) {
+        var Var2 = "test";
+    }
+    console.log(localVar);
+    console.log(Var2);
 }
 
 localFunction();
@@ -187,11 +194,12 @@ fruits.pop();
 for (let fruit of fruits) {
     console.log(fruit);
 }
-
 let person = {
     name: "Huan",
     age: "18", 
     occupation: "Programmer"
 };
 console.log(person);
-console.log(person.name);
+console.log(Object.keys(person.name));
+
+
