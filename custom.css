@@ -1,0 +1,27 @@
+body {
+    margin: 50px;
+}
+
+.container {
+    width: 100%;
+}
+
+.title {
+    width: 100%;
+    text-align: center;
+    white-space: nowrap;
+    font-family: "Red Rose", serif;
+}
+
+.search-box {}
+
+.description {}
+
+.data-box {}
+
+.red-rose h1 {
+    font-family: "Red Rose", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}

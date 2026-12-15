@@ -5,14 +5,12 @@ let isStudent = true;
 
 let challenge = '30 Days of JavaScript'
 console.log(challenge)
-console.log(length(challenge))
-for (let i = 0; i < length(challenge); i++) {
-    i.toUpperCase()
-
-}
-for (let i = 0; i < length(challenge); i++) {
-    i.toLowerCase()
-
-}
+console.log(challenge.length)
 challenge.toUpperCase()
 challenge.toLowerCase()
+challenge.slice(0, 4)
+challenge.substring(0, 4)
+challenge.slice(3)
+challenge.includes("Script")
+challenge.split(" ")
+challenge.indexOf("a")

@@ -201,5 +201,3 @@ let person = {
 };
 console.log(person);
 console.log(Object.keys(person.name));
-
-
